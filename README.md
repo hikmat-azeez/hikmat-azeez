@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Hikmat 👋
 
-<!--
-**hikmat-azeez/hikmat-azeez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently learning Python and developing my skills through practical projects. I'm interested in exploring technology, data and how they can be applied to solve real-world problems, particularly in healthcare.
 
-Here are some ideas to get you started:
+### What I'm exploring
+- Python
+- Data analysis
+- Software development
+- Health technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+1. Patient Management System
+
+A Python project for managing patient records and basic patient information.
+
+Built using Object-Oriented Programming (OOP).
+
+View Repository
+
+2. Transaction Record Manager
+
+A Python project for recording and managing financial transactions.
+
+Currently in development.
+
+View Repository
+
+### Connect with me
+- [LinkedIn](https://www.linkedin.com/in/hikmat-azeez1)
