@@ -15,7 +15,7 @@ A Python project for managing patient records and basic patient information.
 
 Built using Object-Oriented Programming (OOP).
 
-View Repository
+View Repository: https://github.com/hikmat-azeez/patient-management-system
 
 2. Transaction Record Manager
 
@@ -23,7 +23,7 @@ A Python project for recording and managing financial transactions.
 
 Currently in development.
 
-View Repository
+
 
 ### Connect with me
 - [LinkedIn](https://www.linkedin.com/in/hikmat-azeez1)
